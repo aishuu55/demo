@@ -1,0 +1,1 @@
+package com.nxtfrontier.orbitt.identity.enums; public enum UserRole { USER, BUSINESS, ARBITRATOR, ADMIN }

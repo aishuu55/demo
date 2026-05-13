@@ -1,0 +1,14 @@
+# Frontend
+frontend/node_modules
+frontend/.next
+
+# Backend
+backend/target
+*.log
+
+# Env
+.env
+.env.local
+
+# OS
+.DS_Store

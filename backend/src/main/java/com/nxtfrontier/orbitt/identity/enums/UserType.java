@@ -1,0 +1,1 @@
+package com.nxtfrontier.orbitt.identity.enums; public enum UserType { INDIVIDUAL, BUSINESS, ARBITRATOR }

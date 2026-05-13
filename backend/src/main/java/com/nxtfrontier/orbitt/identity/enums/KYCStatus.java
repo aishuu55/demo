@@ -1,0 +1,1 @@
+package com.nxtfrontier.orbitt.identity.enums; public enum KYCStatus { PENDING, UNDER_REVIEW, VERIFIED, REJECTED }

@@ -1,0 +1,1 @@
+package com.nxtfrontier.orbitt.escrow.enums; public enum EscrowStatus { UNFUNDED, FUNDED, HELD, RELEASED, REFUNDED, DISPUTED }

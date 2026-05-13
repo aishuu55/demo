@@ -1,0 +1,1 @@
+package com.nxtfrontier.orbitt.dispute.enums; public enum DisputeStatus { OPEN, UNDER_REVIEW, RESOLVED, CLOSED, WITHDRAWN }

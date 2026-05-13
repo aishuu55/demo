@@ -1,0 +1,1 @@
+package com.nxtfrontier.orbitt.contract.enums; public enum ContractStatus { DRAFT, ACTIVE, COMPLETED, CANCELLED, DISPUTED }

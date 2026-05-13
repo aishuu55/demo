@@ -1,0 +1,1 @@
+package com.nxtfrontier.orbitt.asset.enums; public enum AssetAvailabilityStatus { AVAILABLE, IN_USE, DISPOSED }

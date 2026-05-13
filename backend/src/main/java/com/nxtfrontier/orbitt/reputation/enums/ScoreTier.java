@@ -1,0 +1,1 @@
+package com.nxtfrontier.orbitt.reputation.enums; public enum ScoreTier { BRONZE, SILVER, GOLD, PLATINUM }
